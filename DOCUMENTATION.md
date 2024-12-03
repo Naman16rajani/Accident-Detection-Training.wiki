@@ -26,7 +26,25 @@ Click on the Play button to the right of app to build and launch the application
 
 <img width="895" alt="Screenshot 2024-12-03 at 1 58 05 PM" src="https://github.com/user-attachments/assets/ff7bb4b7-30ea-47c7-980f-14e27c9a37da">
  
+## Section 2 Code Description
 
+This project uses Vision Transformers (ViT) to detect car crashes from video or image data. The goal is to classify frames or video segments as "crash" or "no crash," enabling automated accident detection in real-time surveillance systems.
+
+### Files and Structure:
+- **`main.py`**: The main script that runs the entire pipeline, from data preprocessing to model training and inference.
+- **`dataset/`**: Contains the dataset of car crash videos or images. This directory includes folders for training, validation, and testing data, organized by class.
+- **`model.py`**: Defines the Vision Transformer (ViT) model architecture.
+- **`train.py`**: Handles the training process, including data augmentation, optimizer setup, and model evaluation.
+- **`utils.py`**: Contains helper functions for preprocessing, data loading, and evaluation metrics.
+- **`requirements.txt`**: Lists the necessary Python libraries and dependencies.
+- **`README.md`**: An overview of the project, setup instructions, and usage.
+
+### How it works:
+1. **Preprocessing**: Frames from videos or images are preprocessed for model input.
+2. **Model Training**: ViT is trained using labeled data to classify crash events.
+3. **Prediction**: Given a new frame or video segment, the trained model predicts whether a crash occurs.
+
+This project demonstrates the power of ViT in real-world surveillance and accident detection.
 
 
 
