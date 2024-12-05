@@ -50,7 +50,7 @@ This project demonstrates the power of ViT in real-world surveillance and accide
 # Screenshots of the app
 ![IMG_3356](https://github.com/user-attachments/assets/5b620970-5373-4627-b9c1-ed7187a37505)
 
-<img width="895" alt="IMG_3356" src="https://github.com/user-attachments/assets/5b620970-5373-4627-b9c1-ed7187a37505">
+<img width="400" alt="IMG_3356" src="https://github.com/user-attachments/assets/5b620970-5373-4627-b9c1-ed7187a37505">
 
 
 
