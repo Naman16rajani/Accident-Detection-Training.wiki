@@ -56,6 +56,7 @@ This project demonstrates the power of ViT in real-world surveillance and accide
 
 ## 3.
 <img width="500" alt="IMG_3358" src="https://github.com/user-attachments/assets/1d103747-ed38-4fb8-8af0-62813724d41c">
+
 ## 4.
 <img width="500" alt="IMG_3360" src="https://github.com/user-attachments/assets/c05d0f7d-fa9c-4b8a-ba66-53828a18607d">
 
