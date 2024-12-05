@@ -1,5 +1,4 @@
 
-![IMG_3356](https://github.com/user-attachments/assets/1110f647-3a00-4fb5-b144-ed575174cede)
 # PROJECT 2
 Names : Sarvesh Gupta, Naman Rajani and Dhrumil Patel
 
