@@ -45,6 +45,8 @@ This project uses Vision Transformers (ViT) to detect car crashes from video or 
 3. **Prediction**: Given a new frame or video segment, the trained model predicts whether a crash occurs.
 
 This project demonstrates the power of ViT in real-world surveillance and accident detection.
+# screenshots of the app
+## 
 
 
 
