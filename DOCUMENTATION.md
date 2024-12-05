@@ -47,7 +47,7 @@ This project uses Vision Transformers (ViT) to detect car crashes from video or 
 This project demonstrates the power of ViT in real-world surveillance and accident detection.
 
 # screenshots of the app
-<img width="700" alt="IMG_3357" src="https://drive.google.com/file/d/1waYVFgqGW0Z59iOUxSPXJRW8BE-QwSOe/view?usp=drive_link">
+<img width="700" src="https://drive.google.com/file/d/1waYVFgqGW0Z59iOUxSPXJRW8BE-QwSOe/view?usp=drive_link">
 
 
 
